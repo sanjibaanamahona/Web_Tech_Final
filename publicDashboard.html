@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admission Orbit - Public Universities</title>
+
+    <link rel="stylesheet" href="publicDashboard.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="hero">
+
+        <h1>ADMISSION ORBIT</h1>
+
+        <p>
+            Find public universities in Bangladesh, compare deadlines
+            and fees, and check your eligibility.
+        </p>
+
+    </header>
+
+
+    <!-- Main Container -->
+
+    <main class="container">
+
+
+        <!-- Dashboard Heading and Sorting -->
+
+        <div class="dashboard-header">
+
+            <h2>Public Universities</h2>
+
+            <select id="sortUniversity">
+
+                <option value="alphabetical">
+                    Sort: Alphabetical
+                </option>
+
+                <option value="deadline">
+                    Sort: Deadline
+                </option>
+
+                <option value="fee">
+                    Sort: Application Fee
+                </option>
+
+            </select>
+
+        </div>
+
+
+
+        <!-- University Cards -->
+
+        <div class="university-grid" id="universityGrid">
+
+
+            <!-- BUET -->
+
+            <a href="buet.html"
+                class="university-card"
+                data-name="Bangladesh University of Engineering and Technology (BUET)"
+                data-deadline="2027-01-07"
+                data-fee="1300">
+
+                <h3>
+                    Bangladesh University of Engineering and Technology (BUET)
+                </h3>
+
+                <p>
+                    7 January 2027 | 1300 Tk
+                </p>
+
+            </a>
+
+
+
+            <!-- BUP -->
+
+            <a href="bup.html"
+                class="university-card"
+                data-name="Bangladesh University of Professionals"
+                data-deadline=""
+                data-fee="1100">
+
+                <h3>
+                    Bangladesh University of Professionals
+                </h3>
+
+                <p>
+                    Deadline not added | 1100 Tk
+                </p>
+
+            </a>
+
+
+
+            <!-- CUET -->
+
+            <a href="ckruet.html"
+                class="university-card"
+                data-name="Chittagong University of Engineering and Technology (CUET)"
+                data-deadline=""
+                data-fee="">
+
+                <h3>
+                    Chittagong University of Engineering & Technology (CUET)
+                </h3>
+
+                <p>
+                    Deadline not added | Fee not added
+                </p>
+
+            </a>
+
+
+
+            <!-- Dhaka University -->
+
+            <a href="du.html"
+                class="university-card"
+                data-name="Dhaka University"
+                data-deadline="2026-11-25"
+                data-fee="1200">
+
+                <h3>
+                    Dhaka University
+                </h3>
+
+                <p>
+                    25 November 2026 | 1200 Tk
+                </p>
+
+            </a>
+
+
+
+            <!-- GST -->
+
+            <a href="gst.html"
+                class="university-card"
+                data-name="GST"
+                data-deadline=""
+                data-fee="">
+
+                <h3>
+                    GST
+                </h3>
+
+                <p>
+                    Deadline not added | Fee not added
+                </p>
+
+            </a>
+
+
+
+            <!-- Jahangirnagar University -->
+
+            <a href="ju.html"
+                class="university-card"
+                data-name="Jahangirnagar University"
+                data-deadline="2026-12-15"
+                data-fee="800">
+
+                <h3>
+                    Jahangirnagar University
+                </h3>
+
+                <p>
+                    15 December 2026 | 800 Tk
+                </p>
+
+            </a>
+
+
+
+            <!-- KUET -->
+
+            <a href="kuet.html"
+                class="university-card"
+                data-name="Khulna University of Engineering and Technology (KUET)"
+                data-deadline=""
+                data-fee="">
+
+                <h3>
+                    Khulna University of Engineering & Technology (KUET)
+                </h3>
+
+                <p>
+                    Deadline not added | Fee not added
+                </p>
+
+            </a>
+
+
+
+            <!-- MIST -->
+
+            <a href="mist.html"
+                class="university-card"
+                data-name="Military Institute of Science and Technology"
+                data-deadline=""
+                data-fee="">
+
+                <h3>
+                    Military Institute of Science and Technology
+                </h3>
+
+                <p>
+                    Deadline not added | Fee not added
+                </p>
+
+            </a>
+
+
+
+            <!-- Rajshahi University -->
+
+            <a href="rajshahi.html"
+                class="university-card"
+                data-name="Rajshahi University"
+                data-deadline=""
+                data-fee="">
+
+                <h3>
+                    Rajshahi University
+                </h3>
+
+                <p>
+                    Deadline not added | Fee not added
+                </p>
+
+            </a>
+
+
+
+            <!-- RUET -->
+
+            <a href="ruet.html"
+                class="university-card"
+                data-name="Rajshahi University of Engineering and Technology (RUET)"
+                data-deadline=""
+                data-fee="">
+
+                <h3>
+                    Rajshahi University of Engineering & Technology (RUET)
+                </h3>
+
+                <p>
+                    Deadline not added | Fee not added
+                </p>
+
+            </a>
+
+
+        </div>
+
+
+
+        <!-- Back Button -->
+
+        <div class="buttons">
+
+            <a href="choose.html" class="back">
+                Back
+            </a>
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- JavaScript for Sorting -->
+
+    <script>
+
+        const universityGrid =
+            document.getElementById("universityGrid");
+
+        const sortUniversity =
+            document.getElementById("sortUniversity");
+
+
+        function sortUniversities() {
+
+            let universities = Array.from(
+                universityGrid.querySelectorAll(".university-card")
+            );
+
+            let sortType = sortUniversity.value;
+
+
+            // Alphabetical Sorting
+
+            if (sortType === "alphabetical") {
+
+                universities.sort(function(a, b) {
+
+                    return a.dataset.name.localeCompare(
+                        b.dataset.name
+                    );
+
+                });
+
+            }
+
+
+            // Deadline Sorting
+
+            else if (sortType === "deadline") {
+
+                universities.sort(function(a, b) {
+
+                    let dateA = a.dataset.deadline;
+                    let dateB = b.dataset.deadline;
+
+                    if (dateA === "") return 1;
+                    if (dateB === "") return -1;
+
+                    return dateA.localeCompare(dateB);
+
+                });
+
+            }
+
+
+            // Application Fee Sorting
+
+            else if (sortType === "fee") {
+
+                universities.sort(function(a, b) {
+
+                    let feeA = a.dataset.fee;
+                    let feeB = b.dataset.fee;
+
+                    if (feeA === "") return 1;
+                    if (feeB === "") return -1;
+
+                    return Number(feeA) - Number(feeB);
+
+                });
+
+            }
+
+
+            // Display Sorted Universities
+
+            universities.forEach(function(university) {
+
+                universityGrid.appendChild(university);
+
+            });
+
+        }
+
+
+        sortUniversity.addEventListener(
+            "change",
+            sortUniversities
+        );
+
+
+        // Initial Alphabetical Sorting
+
+        sortUniversities();
+
+    </script>
+
+
+</body>
+
+</html>

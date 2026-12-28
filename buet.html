@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BUET - Admission Orbit</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- University Header -->
+
+    <div class="hero">
+
+        <a href="publicDashboard.html" class="back-link">
+            ← Back to all universities
+        </a>
+
+        <br>
+
+        <div class="university-type">
+            PUBLIC
+        </div>
+
+        <h1>
+            Bangladesh University of Engineering and Technology
+        </h1>
+
+    </div>
+
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+
+        <!-- Information Cards -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <h4>APPLICATION DEADLINE</h4>
+
+                <p>02 December 2025</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h4>APPLICATION FEE</h4>
+
+                <p>1300 Tk (Ka), 1500 Tk (Kha)</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h4>APPLICATION OPENS</h4>
+
+                <p>16 November 2025</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <h4>ADMISSION TEST</h4>
+
+                <p>MCQ and Written</p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Main Content -->
+
+        <div class="content-grid">
+
+
+            <!-- University Details Section -->
+
+            <div class="details-card">
+
+
+                <!-- About -->
+
+                <div class="section-item">
+
+                    <h3>ABOUT</h3>
+
+                    <p>
+                        Bangladesh University of Engineering and Technology (BUET)
+                        is a public engineering university located in Dhaka,
+                        Bangladesh.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Application Period -->
+
+                <div class="section-item">
+
+                    <h3>APPLICATION PERIOD</h3>
+
+                    <p>
+                        16 November 2025 to 02 December 2025
+                    </p>
+
+                </div>
+
+
+
+                <!-- GPA Requirements -->
+
+                <div class="section-item">
+
+                    <h3>ADMISSION REQUIREMENTS</h3>
+
+                    <p>
+                        Required SSC GPA: 4.00
+                    </p>
+
+                    <p>
+                        Required HSC GPA: 5.00
+                    </p>
+
+                    <p>
+                        Group: Science
+                    </p>
+
+                </div>
+
+
+
+                <!-- Admission Test -->
+
+                <div class="section-item">
+
+                    <h3>ADMISSION TEST</h3>
+
+                    <p>
+                        Exam Format: MCQ (Preliminary), Written (Final)
+                    </p>
+
+                    <p>
+                        Exam Marks: 100 (MCQ), 300 (Written)
+                    </p>
+
+                    <p>
+                        Subjects: Mathematics, Physics, Chemistry
+                    </p>
+
+                </div>
+
+
+
+                <!-- Units -->
+
+                <div class="section-item">
+
+                    <h3>ADMISSION UNITS</h3>
+
+                    <p>
+                        Ka - Engineering
+                    </p>
+
+                    <p>
+                        Kha - Architecture
+                    </p>
+
+                </div>
+
+
+
+                <!-- Other Information -->
+
+                <div class="section-item">
+
+                    <h3>UNIVERSITY INFORMATION</h3>
+
+                    <p>
+                        Total Seats: 1305
+                    </p>
+
+                    <p>
+                        District: Dhaka
+                    </p>
+
+                    <p>
+                        Application Fee (Ka): 1300 Tk
+                    </p>
+
+                    <p>
+                        Application Fee (Kha): 1500 Tk
+                    </p>
+
+                </div>
+
+
+
+                <!-- Departments -->
+
+                <div class="section-item">
+
+                    <h3>AVAILABLE DEPARTMENTS</h3>
+
+                    <div class="department-list">
+
+                        <p>
+                            Chemical Engineering - 120
+                        </p>
+
+                        <p>
+                            Materials and Metallurgical Engineering - 60
+                        </p>
+
+                        <p>
+                            Nanomaterials and Ceramic Engineering
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- Eligibility Section -->
+
+            <div class="eligibility">
+
+                <h3>Check Your Eligibility</h3>
+
+                <p>
+                    Enter your results to see whether you may be
+                    eligible to apply to BUET.
+                </p>
+
+
+
+                <!-- SSC GPA -->
+
+                <div class="input-group">
+
+                    <label for="ssc">
+                        SSC GPA
+                    </label>
+
+                    <input
+                        type="number"
+                        id="ssc"
+                        placeholder="5.00"
+                        min="0"
+                        max="5"
+                        step="0.01"
+                    >
+
+                </div>
+
+
+
+                <!-- HSC GPA -->
+
+                <div class="input-group">
+
+                    <label for="hsc">
+                        HSC GPA
+                    </label>
+
+                    <input
+                        type="number"
+                        id="hsc"
+                        placeholder="5.00"
+                        min="0"
+                        max="5"
+                        step="0.01"
+                    >
+
+                </div>
+
+
+
+                <!-- Group -->
+
+                <div class="input-group">
+
+                    <label for="group">
+                        GROUP
+                    </label>
+
+                    <select id="group">
+
+                        <option value="">
+                            Select Your Group
+                        </option>
+
+                        <option value="Science">
+                            Science
+                        </option>
+
+                        <option value="Business Studies">
+                            Business Studies
+                        </option>
+
+                        <option value="Humanities">
+                            Humanities
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- Eligibility Result -->
+
+                <div id="result"></div>
+
+
+
+                <!-- Check Eligibility Button -->
+
+                <button
+                    type="button"
+                    onclick="checkEligibility()"
+                >
+                    Check Eligibility
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Bottom Buttons -->
+
+        <div class="buttons">
+
+            <button
+                type="button"
+                class="apply"
+                onclick="applyNow()"
+            >
+                Apply
+            </button>
+
+
+            <button
+                type="button"
+                class="back"
+                onclick="goBack()"
+            >
+                Back
+            </button>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="buet.js"></script>
+
+</body>
+
+</html>

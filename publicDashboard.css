@@ -1,0 +1,266 @@
+
+/* Universal Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #285f91;
+}
+
+
+/* Header */
+
+.hero {
+    text-align: center;
+    padding: 42px 20px 35px;
+    background-color: #f4f8fb;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    letter-spacing: 5px;
+    color: #376f9f;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #718ba5;
+}
+
+
+/* Main Container */
+
+.container {
+    width: 87%;
+    max-width: 1270px;
+    margin: 15px auto 40px;
+}
+
+
+/* Dashboard Header */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+
+/* Public Universities Heading */
+
+.dashboard-header h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: #376f9f;
+
+    background-color: #eaf3fc;
+
+    border: 1px solid #d1e4f5;
+    border-bottom: 4px solid #4b98d0;
+
+    padding: 18px 28px;
+    border-radius: 10px;
+}
+
+
+/* Sorting Dropdown */
+
+.dashboard-header select {
+    width: 275px;
+    padding: 14px 18px;
+
+    background-color: white;
+
+    border: 1px solid #d1e0ed;
+    border-radius: 11px;
+
+    font-size: 16px;
+    color: #294d70;
+
+    cursor: pointer;
+}
+
+.dashboard-header select:focus {
+    outline: none;
+    border-color: #4b98d0;
+}
+
+
+/* University Grid */
+
+.university-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px 50px;
+}
+
+
+/* University Cards */
+
+.university-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-height: 135px;
+
+    background-color: #eaf3fc;
+
+    border: 1px solid #d1e4f5;
+    border-bottom: 5px solid #4b98d0;
+
+    padding: 22px 24px;
+
+    border-radius: 13px;
+
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+
+/* Card Hover */
+
+.university-card:hover {
+    background-color: #e1effb;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 12px rgba(45, 100, 150, 0.10);
+}
+
+
+/* University Name */
+
+.university-card h3 {
+    font-size: 19px;
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    color: #28669d;
+
+    margin-bottom: 10px;
+}
+
+
+/* Deadline and Fee */
+
+.university-card p {
+    font-size: 15px;
+
+    color: #718ba5;
+
+    line-height: 1.5;
+}
+
+
+/* Back Button */
+
+.buttons {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.back {
+    display: inline-block;
+
+    padding: 12px 35px;
+
+    background-color: #eaf3fc;
+
+    color: #28669d;
+
+    border: 1px solid #d1e4f5;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    transition: 0.2s;
+}
+
+.back:hover {
+    background-color: #d8eafa;
+}
+
+
+/* Tablet Responsive */
+
+@media (max-width: 850px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .university-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+        font-size: 29px;
+        letter-spacing: 3px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .dashboard-header h2 {
+        text-align: center;
+        font-size: 21px;
+    }
+
+    .dashboard-header select {
+        width: 100%;
+    }
+
+    .university-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .university-card {
+        min-height: 115px;
+        padding: 18px;
+    }
+
+    .university-card h3 {
+        font-size: 17px;
+    }
+
+}
